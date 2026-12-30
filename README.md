@@ -4,7 +4,7 @@ A practical Wazuh lab covering SIEM, XDR, agent deployment, log analysis, threat
 
 ---
 
-> 📺 **Channel YouTube:** [Very Research — @veryresearch](https://www.youtube.com/@veryresearch) · 💻 **GitHub:** [veryacademy057-del](https://github.com/veryacademy057-del)
+> 📺 **Channel YouTube:** [Very Research — @veryresearch](https://www.youtube.com/@veryresearch) · 💻 **GitHub:** [veryvea](https://github.com/veryvea)
 
 ## 📖 Tentang
 
@@ -43,7 +43,7 @@ wazuh-lab/
 ## 🔗 Tautan
 
 - ▶️ YouTube: https://www.youtube.com/@veryresearch
-- 💻 GitHub: https://github.com/veryacademy057-del
+- 💻 GitHub: https://github.com/veryvea
 
 ## 📝 Lisensi
 
